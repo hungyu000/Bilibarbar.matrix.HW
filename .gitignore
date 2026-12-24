@@ -1,0 +1,8 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.o
+a.out
+
+# Local IDE settings
+.vscode/
